@@ -4,7 +4,7 @@ My name is Bilal and i am a junior-level web-developer for 2 years now. I work i
 
 ## My most-popular repository
 
-Chemperator is my actual most-popular project. This software is based on php and a mariadb database. It will help chemistry companies to organize whole processes in developing, fullfilling and selling cleaning-products.
+[Chemperator](https://github.com/kebab-case-dev/chemperator) is my actual most-popular project. This software is based on php and a mariadb database. It will help chemistry companies to organize whole processes in developing, fullfilling and selling cleaning-products.
 
 ## My journey:
 
